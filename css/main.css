@@ -1,0 +1,571 @@
+
+.main{
+     height: 87vh;
+     position: relative;
+}
+
+.vidio{
+    height: 100%;
+    overflow: hidden;
+}
+
+.vidio video{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.main-titlebox{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.main-title a{
+    font-size: 48px;
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.main-btn{
+    padding: 12px 24px;
+    border-radius: 30px;
+    background-color: transparent;
+    cursor: pointer;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+
+
+/*****공통영역*****/
+h3{
+    font-size: 36px;
+    line-height: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.mini-title{
+    margin-bottom: 50px;
+    line-height: 25px;
+    font-size: 18px;
+}
+
+.more-btn{
+    width: 120px;
+    height: 40px;
+    border: 1px solid #d4d4d4;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+}
+
+.img-titlecon{
+    text-align: left;
+    margin-top: 10px;
+}
+
+.price{
+    font-weight: bold;
+}
+
+.titlecon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+
+/*************sec1*****************/
+.sec1{
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec1-titlecon{
+    width: 35%;
+    padding:0 80px;
+}
+
+
+
+
+
+/**********swiper*****************/
+ .swiper {
+      width:65%;
+
+    }
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.swiper-wrapper{
+    margin-bottom: 80px;
+}
+
+.swiper-pagination-bullet-active{
+    background:#D6001C;
+}
+
+
+
+
+/*************sec2*****************/
+.sec2{
+    padding: 100px 5vw;
+    margin-top: 100px;
+}
+
+
+/*이미지 콘텐츠 영역*/
+.sec2-imgbox{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+.sec2con-left{
+    width: 48%;
+}
+
+.sec2con-left img{
+    height: 100%;
+}
+
+.sec2con-right{
+    width: 48%;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.row:last-child{
+    margin-bottom: 0;
+}
+
+.row li{
+    width: 48%;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.row li img{
+    margin-bottom: 10px;
+}
+
+.sec2-imgtitle, .sec2-imgtxt{
+    line-height: 25px;
+}
+
+.price{
+    font-size: 18px;
+    line-height: 25px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+
+.m-sec2{
+    display: none;
+}
+
+
+/***************sec3*******************/
+.sec3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 5vw;
+}
+
+.sec3-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.sec3-container li{
+    width: 23%;
+    margin-right: 2.666%;
+    margin-bottom: 40px;
+}
+
+.sec3-container li:nth-child(4n){
+    margin-right: 0;
+}
+
+/***************sec4*******************/
+
+.sec4{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 100px 5vw;
+}
+
+.sec4-btn{
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    width: 500px;
+}
+
+.sec4-pc-container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.sec4-pc-container li{
+    margin-right: 20px;
+}
+
+.sec4-pc-container li:last-child{
+    margin-right: 0;
+}
+
+
+.sec4-txtcon{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.price-con{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 10px;
+}
+
+.sec4-name{
+    line-height: 20px;
+}
+
+.price-con{
+    display: flex;
+    justify-content: space-between;
+}
+
+.con-box{
+    display: flex;
+}
+
+.original{
+    text-decoration: line-through;
+    margin-right: 15px;
+    color: #a4a4a4;
+}
+
+.sale{
+    font-weight: bold;
+}
+
+.discount{
+    color: red;
+    padding-right: 20px;
+    margin-top: 5px;
+}
+
+
+/********sec4 수정 시즌세일***********/
+
+.season-sale{
+    display: flex;
+    flex-direction: column;
+}
+
+.category-tab{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+
+.category-tab button{
+    background: none;
+    border: none;
+    font-size: 16px;
+    padding: 8px 30px;
+    cursor: pointer;
+}
+
+.category-tab button.active{
+    font-weight: 700;
+}
+
+.product-list{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.product-list.hidden{
+    display: none;
+}
+
+.product-card{
+    width: calc(25% - 20px);
+    margin: 0 10px 40px;
+
+}
+
+
+
+@media all and (max-width:1625px){
+    h3{
+        font-size: 30px;
+        line-height: 35px;
+    }
+
+    .mini-title{
+        margin-bottom: 50px;
+        line-height: 25px;
+        font-size: 16px;
+    }
+
+    .sec1-titlecon {
+        padding: 0 4vw;
+    }
+
+    .more-btn{
+        width: 100px;
+        height: 35px;
+        font-size: 14px;
+
+    }
+}
+
+@media all and (max-width:1440px){
+    .sec3-imgtxt{
+        white-space: nowrap;         
+        overflow: hidden;            
+        text-overflow: ellipsis;  
+    }
+    .sec3 .price{
+        margin-top: 5px;
+    }
+}
+
+
+@media all and (max-width:1260px) {
+
+    .more-btn{
+        width: 100px;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    .img-titlecon{
+        font-size: 15px;
+    }
+
+    .price{
+        font-size: 14px;
+        margin-top: 0;
+    }
+
+
+    /***sec2***/
+
+    .sec2-imgtitle, .sec2-imgtxt {
+        font-size: 14px;
+        line-height: 18px;
+    }
+    .sec2 .price{
+        margin-top: 10px;
+    }
+
+
+    /***sec4***/
+
+    .sec4-pc-container{
+        font-size: 14px;
+    }
+
+}
+
+
+@media all and (max-width:1024px){
+    h3{
+        margin-bottom: 8px;
+    }
+
+    .sec1-titlecon {
+        width: 43%;
+    }
+    
+    .mini-title{
+        margin-bottom: 20px;
+    }
+
+    .more-btn{
+        width: 100px;
+        height: 30px;
+    }
+
+    .swiper {
+        width: 60%;
+    }
+
+
+    /***********시즌세일***************/
+
+    .product-card{
+        width: calc(50% - 20px);
+    }
+
+    .category-tab button {
+        font-size: 14px;
+        padding: 8px 20px;
+    }
+
+}
+
+@media all and (max-width:880px){
+    .sec1{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 5vw;
+    }
+
+    .sec1-titlecon{
+        width: 100%;
+        margin-bottom: 40px;
+        padding: 0;
+    }
+    .swiper{
+        width: 100%;
+    }
+
+    /*******m-sec2********/
+    .sec2{
+        display: none;
+    }
+
+    .m-sec2{
+        margin-top: 100px;
+        padding: 0 5vw;
+        display: block;
+    }
+        
+    .m-sec2 .titlecon{
+        align-items: flex-start;
+    }
+
+    .m-sec2 .swiper{
+        width: 100%;
+    }
+
+    .m-sec2 .price{
+        margin-top: 10px;
+    }
+
+    /***sec3***/
+    .sec3{  
+        align-items: flex-start;
+    }
+
+    .sec3 .titlecon{
+        align-items: flex-start;
+    }
+
+    .sec3-container li{
+        width: 48%;
+        margin-right: 4%;
+    }
+    .sec3-container li:nth-child(2n) {
+        margin-right: 0;
+    }
+
+
+    /***********시즌세일************/
+
+    .sec4-txtcon{
+        font-size: 14px;
+    }
+
+    .price-con{
+        margin-top: 5px;
+    }
+}
+
+
+
+@media all and (max-width:450px){
+    .sec1{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    h3{
+        font-size: 25px;
+        margin-bottom: 0;
+        line-height: 40px;
+    }
+
+    .sec1-titlecon{
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .mini-title{
+        font-size: 14px;
+        line-height: 18px;
+        margin-bottom: 15px;
+    }
+
+    .imgtitle, .price{
+
+    }
+
+    /*******m-sec2********/
+
+
+    /*******시즌세일********/
+
+    .category-tab button{
+        padding:8px 15px ;
+    } 
+
+    .price-con {
+        flex-direction: column;
+    }
+
+    .con-box {
+        flex-direction: column;
+    }
+}
+
+
+
+
